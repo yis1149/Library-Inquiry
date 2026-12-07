@@ -1,0 +1,5 @@
+openpyxl
+selenium
+webdriver-manager
+pyinstaller
+sv-ttk

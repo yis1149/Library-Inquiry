@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>📚 도서관 청구기호 자동 검색</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/static/style.css" />
+</head>
+<body class="dark">
+
+  <!-- ══════════ HEADER ══════════ -->
+  <header class="app-header">
+    <div class="header-inner">
+      <div class="header-title">
+        <span class="header-icon">📚</span>
+        <div>
+          <h1>도서관 청구기호 자동 검색</h1>
+          <p class="header-sub">Google Sheets 연동 · 모바일 지원</p>
+        </div>
+      </div>
+      <button class="btn-icon" id="btn-theme" title="테마 전환" onclick="toggleTheme()">🌙</button>
+    </div>
+  </header>
+
+  <!-- ══════════ MAIN ══════════ -->
+  <main class="app-main">
+
+    <!-- ── Step 1: 구글 시트 연결 ── -->
+    <section class="card" id="card-connect">
+      <div class="card-header">
+        <span class="step-badge">1</span>
+        <h2>Google Sheets 연결</h2>
+      </div>
+      <div class="card-body">
+        <label class="field-label">스프레드시트 URL 또는 ID</label>
+        <div class="input-row">
+          <input type="text" id="input-sheet-url" class="input-field"
+            placeholder="https://docs.google.com/spreadsheets/d/...  또는  시트 ID" />
+          <button class="btn btn-primary" id="btn-connect" onclick="connectSheet()">연결</button>
+        </div>
+        <p class="field-hint">⚠ 서비스 계정(credentials.json)에 해당 시트의 편집 권한이 있어야 합니다.</p>
+      </div>
+    </section>
+
+    <!-- ── Step 2: 시트 & 열 설정 ── -->
+    <section class="card disabled" id="card-sheet-config">
+      <div class="card-header">
+        <span class="step-badge">2</span>
+        <h2>시트 및 열 설정</h2>
+      </div>
+      <div class="card-body">
+        <div class="grid-3">
+          <div class="field-group">
+            <label class="field-label">작업할 시트(탭) 선택</label>
+            <select class="select-field" id="select-sheet" onchange="loadHeaders()" disabled>
+              <option value="">-- 시트 선택 --</option>
+            </select>
+          </div>
+          <div class="field-group">
+            <label class="field-label">책 제목 열(Column) 선택</label>
+            <select class="select-field" id="select-title-col" disabled>
+              <option value="">-- 열 선택 --</option>
+            </select>
+          </div>
+          <div class="field-group">
+            <label class="field-label">작가 열(Column) 선택</label>
+            <select class="select-field" id="select-author-col" disabled>
+              <option value="">-- 선택 안함 --</option>
+            </select>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── Step 3: 도서관 선택 ── -->
+    <section class="card disabled" id="card-lib-config">
+      <div class="card-header">
+        <span class="step-badge">3</span>
+        <h2>도서관 선택 및 결과 열 지정</h2>
+      </div>
+      <div class="card-body">
+        <div class="lib-header-row">
+          <span class="lib-col-sel">선택</span>
+          <span class="lib-col-name">도서관 이름</span>
+          <span class="lib-col-result">결과 저장 열</span>
+          <span class="lib-col-clean">특수문자 제거</span>
+          <span class="lib-col-status">상태</span>
+        </div>
+        <div id="lib-list">
+          {% for lib in libraries %}
+          <div class="lib-row" id="lib-row-{{ loop.index }}">
+            <label class="toggle-wrap lib-col-sel">
+              <input type="checkbox" class="lib-checkbox" data-lib="{{ lib }}" onchange="onLibToggle(this)" />
+              <span class="toggle-slider"></span>
+            </label>
+            <span class="lib-col-name lib-name">{{ lib }}</span>
+            <select class="select-field select-sm lib-col-result lib-result-col" data-lib="{{ lib }}" disabled>
+              <option value="">빈 열 자동 추가</option>
+            </select>
+            <label class="checkbox-wrap lib-col-clean">
+              <input type="checkbox" class="lib-clean-check" data-lib="{{ lib }}" disabled />
+              <span class="checkmark"></span>
+            </label>
+            <span class="lib-status lib-col-status" id="status-{{ loop.index }}">
+              <span class="dot dot-idle"></span><span class="status-text">대기중</span>
+            </span>
+          </div>
+          {% endfor %}
+        </div>
+      </div>
+    </section>
+
+    <!-- ── Step 4: 실행 제어 ── -->
+    <section class="card disabled" id="card-run">
+      <div class="card-header">
+        <span class="step-badge">4</span>
+        <h2>실행 및 검색 모드</h2>
+      </div>
+      <div class="card-body">
+        <div class="run-row">
+          <div class="field-group" style="flex:0 0 auto; min-width:150px">
+            <label class="field-label">검색 모드</label>
+            <select class="select-field" id="select-mode">
+              <option value="처음부터">처음부터</option>
+              <option value="이어서">이어서</option>
+              <option value="오류재검색">오류재검색</option>
+            </select>
+          </div>
+          <div class="btn-group" style="flex:1">
+            <button class="btn btn-success btn-lg" id="btn-start" onclick="startSearch()" disabled>
+              ▶ 검색 시작
+            </button>
+            <button class="btn btn-danger btn-lg" id="btn-stop" onclick="stopSearch()" disabled>
+              ■ 검색 중지
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── Step 5: 진행 상황 ── -->
+    <section class="card" id="card-progress">
+      <div class="card-header">
+        <span class="step-badge">5</span>
+        <h2>실시간 진행 상황</h2>
+      </div>
+      <div class="card-body">
+
+        <!-- 통계 카드 -->
+        <div class="stats-grid">
+          <div class="stat-card">
+            <div class="stat-label">전체 도서</div>
+            <div class="stat-value" id="stat-total">-</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-label">진행 번호</div>
+            <div class="stat-value stat-blue" id="stat-current">-</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-label">성공 건수</div>
+            <div class="stat-value stat-green" id="stat-success">0</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-label">실패 건수</div>
+            <div class="stat-value stat-red" id="stat-failed">0</div>
+          </div>
+        </div>
+
+        <!-- 현재 검색 중 -->
+        <div class="current-title-bar">
+          <span class="current-label">현재 검색 중:</span>
+          <span class="current-value" id="stat-curr-title">대기 중</span>
+        </div>
+
+        <!-- 진행률 바 -->
+        <div class="progress-wrap">
+          <div class="progress-bar-bg">
+            <div class="progress-bar-fill" id="progress-fill" style="width:0%"></div>
+          </div>
+          <span class="progress-pct" id="progress-pct">0% (0/0)</span>
+        </div>
+
+        <!-- 로그 -->
+        <div class="log-box" id="log-box"></div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Toast 알림 -->
+  <div class="toast" id="toast"></div>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>

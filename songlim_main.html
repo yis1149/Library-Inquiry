@@ -1,0 +1,1240 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+	<title>송림도서관</title>
+	<meta name="theme-color" content="#1354DE">
+	<meta charset="utf-8">
+<meta http-equiv="X-UA-Compatible" content="IE=edge" >
+<meta name="viewport" content="width=device-width, initial-scale=1.0, minimum-scale=1, maximum-scale=1, user-scalable=yes" >
+<meta name="description" lang="ko" content="동구구립도서관 슬로건" >
+<meta property="og:type" content="website">
+<meta property="og:image" content="/share/images/inc/meta_og.png" >
+<meta property="og:title" content="동구구립도서관" >
+<meta property="og:description" content="동구구립도서관" >	
+<link rel="preload" href="/share/css/SCDream.css" as="font" type="font/woff2" media="all">
+<link rel="stylesheet" type="text/css" href="/share/css/SCDream.css" media="all">
+<link rel="stylesheet" type="text/css" href="/share/css/common.css" media="all">
+<link rel="stylesheet" type="text/css" href="/share/css/inc.css?v1" media="all"> <!-- 본관분관  -->
+<link rel="stylesheet" type="text/css" href="/annex/css/inc.css?v1" media="all"> <!-- 분관  -->
+
+
+<link rel="stylesheet" type="text/css" href="/share/css/shareMain.css" media="all"> <!-- 프로그램, 신간도서 -->
+	<link rel="stylesheet" type="text/css" href="/annex/css/main.css?v1.3" media="all">
+	<script src="/share/js/jquery-3.2.0.min.js"></script>
+	<script src="/share/js/mainui.js"></script>
+</head>
+<body id="songlimLibrary" class="main">
+	<span class="skipnav"><a href="#contents">콘텐츠바로가기</a></span>
+	<div id="wrapper">
+		<!-- header str -->
+		<header>
+	<div class="wrap">
+		<div class="h1">
+			<h1><a href="/songlim">송림도서관</a></h1>
+			<div class="dp_mb gnb_dglibrary">
+				<a href="#">동구도서관</a>
+				<ul>
+	<li><a href="/main/">통합홈페이지</a></li> 
+	<li><a href="/songlim/">송림도서관</a></li>
+	<li><a href="/erum/">이룸청소년도서관</a></li>
+	<li><a href="/shsmall/">송현작은도서관</a></li>
+	<li><a href="/dream/">꿈드림어린이영어도서관</a></li>
+</ul></div>
+		 </div>
+		 <h2 class="ir"><a href="#">메뉴</a></h2>
+		 <nav class="dp_pc">
+			<div class="dp_mb">
+				<h1><a href="/songlim">송림도서관</a></h1>
+				<p class="closeMenu"><a href="#">메뉴닫기</a></p>
+				<p class="myinfo"><a href="/main/login.jsp" onclick="goLoginForm(this);">로그인</a></p>
+					<ul class="mb_nav_banr">
+					<li><a href="#" onclick="alert('로그인후 사용가능합니다.')">모바일회원증</a></li>
+						<li><a href="https://lib.icdonggu.go.kr/libsearch/loan/loanList.do" target="_blank" title="새창_동구 구립도서관 검색시스템">내서재</a></li>
+					<li><a href="/songlim/apply/mypage.jsp">신청 및 예약내역</a></li>
+				</ul>
+			</div>
+			<ul class="menu">
+				<li><a href="/songlim/introduce/greeting.jsp">도서관소개</a>
+					<div class="submenu">
+						<div class="wrap">
+							<p>도서관 소개</p>
+<ul>
+	<li><a href="/songlim/introduce/greeting.jsp">도서관 소개</a>
+		<ul>
+			<li><a href="/songlim/introduce/greeting.jsp">인사말</a></li>
+			<li><a href="/songlim/introduce/history.jsp">연혁</a></li>
+			<li><a href="/songlim/introduce/organize.jsp">조직 및 직원현황</a></li>
+			<li><a href="/songlim/introduce/charter.jsp">도서관 서비스헌장</a></li>
+			<li><a href="/songlim/introduce/rule.jsp">도서관 이용규정</a></li>
+		</ul>
+	</li>
+	<li><a href="/songlim/introduce/operate_songlim.jsp">도서관 이용안내</a>
+		<ul>
+			<li><a href="/songlim/introduce/operate_songlim.jsp">이용시간 및 시설안내</a></li>
+			<li><a href="/songlim/introduce/join.jsp">회원가입 및 책이음 안내</a></li>
+			<li><a href="/songlim/introduce/reference.jsp">자료실 이용안내</a></li>
+			<li><a href="/songlim/introduce/schedule_songlim.jsp">도서관 일정</a></li>
+			<li><a href="/songlim/introduce/location_songlim.jsp">찾아오시는길</a></li>
+		</ul>
+	</li>
+	<li><a href="/songlim/introduce/data_songlim.jsp">도서관 현황</a>
+		<ul>
+			<li><a href="/songlim/introduce/data_songlim.jsp">자료현황</a></li>
+			<li><a href="/songlim/introduce/user_songlim.jsp">이용자 통계</a></li>
+		</ul>
+	</li>
+	<li><a href="/songlim/introduce/small.jsp">작은도서관</a>
+		<ul>
+			<li><a href="/songlim/introduce/small.jsp">작은도서관 소개</a></li>
+			<li><a href="/songlim/introduce/smallstate.jsp">작은도서관별 정보</a></li>
+		</ul>
+	</li>
+</ul></div>
+					</div>
+				</li>
+				<li><a href="/songlim/search/all.jsp">자료검색</a>
+					<div class="submenu">
+						<div class="wrap">
+							<p>자료검색</p>
+<ul>
+	<li><a href="/songlim/search/all.jsp">통합검색</a></li>
+	<li><a href="https://lib.icdonggu.go.kr/libsearch/book/bookBestList.do?manage_code=MA" target="_blank" title="새창_동구구립도서관 검색시스템">인기도서</a></li>
+	<li><a href="https://lib.icdonggu.go.kr/libsearch/book/bookNewList.do?manage_code=MA" target="_blank" title="새창_동구구립도서관 검색시스템">신착도서</a></li>
+	<li><a href="https://lib.icdonggu.go.kr/libsearch/book/bookHopeInfo.do?manage_code=MA" target="_blank" title="새창_동구구립도서관 검색시스템">희망도서</a></li>
+	<li><a href="/songlim/login.jsp?return_uri=/songlim/" onclick="return confirm('로그인이 필요한 서비스 입니다.')">전자도서관</a></li>
+		<li><a href="/songlim/search/periodical_songlim.jsp">정기간행물</a></li>
+	<!-- <li><a href="/songlim/search/db.jsp">원문DB</a></li> -->
+</ul></div>
+					</div>
+				</li>
+				<li><a href="/songlim/apply/info.jsp">교육·문화·행사</a>
+					<div class="submenu">
+						<div class="wrap">
+							<p>교육·문화·행사</p>
+<ul>
+	<li><a href="/songlim/apply/info.jsp">교육·문화·행사 안내</a></li>
+	<li><a href="/songlim/apply/reading.jsp">동아리</a></li>
+	<li><a href="/songlim/apply/edu.jsp">프로그램</a>
+		<ul>
+			<li><a href="/songlim/apply/edu.jsp">참여신청</a></li>
+			<li><a href="/songlim/apply/mypage.jsp" target="_blank" title="새창">신청내역</a></li>
+			<!-- <li><a href="/songlim/apply/event.jsp">행사 신청</a></li> -->
+		</ul>
+	</li>
+	<li><a href="/songlim/apply/volunteer.jsp">자원봉사</a></li>
+	<!-- <li><a href="/songlim/apply/bookstart.jsp">북스타트</a></li> -->
+</ul></div>
+					</div>
+				</li>
+				<li><a href="/songlim/service/reading.jsp">도서관 서비스</a>
+					<div class="submenu">
+						<div class="wrap">
+							<p>도서관 서비스</p>
+<ul>
+	<li><a href="/songlim/service/reading.jsp">시설이용</a>
+		<ul>
+			<li><a href="/songlim/service/reading.jsp">열람실</a></li>
+			<li><a href="/songlim/service/digital.jsp">디지털열람실</a></li>
+			<!-- <li><a href="/songlim/service/vr.jsp">가상현실체험실</a></li> -->
+			<li><a href="/songlim/service/visit_songlim.jsp">견학 신청</a></li>
+			<li><a href="/songlim/service/locker.jsp">사물함 신청</a></li>
+		</ul>
+	</li>
+	<!-- <li><a href="/songlim/service/interlibrary.jsp">상호대차</a></li> -->
+	<li><a href="/songlim/service/smart.jsp">스마트도서관</a></li>
+	<li><a href="/songlim/service/outside.jsp">책나들이(순회문고)</a></li>
+	<li><a href="/songlim/service/post.jsp">책나래</a></li>
+	<li><a href="/songlim/service/national.jsp">책바다(국가상호대차)</a></li>
+</ul></div>
+					</div>
+				</li>
+				<li><a href="/songlim/community/notice_songlim.jsp">열린마당</a>
+					<div class="submenu">
+						<div class="wrap">
+							<p>열린마당</p>
+<ul>
+	<li><a href="/songlim/community/notice_songlim.jsp">공지사항</a></li>
+	<li><a href="/songlim/community/faq.jsp">자주 묻는 질문</a></li>
+	<li><a href="/songlim/community/qna.jsp">질문과답변</a></li>
+	<li><a href="/songlim/community/survey.jsp">설문조사</a></li>
+	<li><a href="/songlim/community/photo_songlim.jsp">사진게시판</a></li>
+	<li><a href="/songlim/community/bookstore.jsp">우리동네서점</a></li>
+</ul></div>
+					</div>
+				</li>
+				<li class="dp_mb"><a href="#" onclick="alert('로그인후 사용가능합니다.')">나의 도서관</a></li>
+					<li class="dp_mb"><a href="/songlim/guide/sitemap.jsp">사이트 이용</a>
+					<div class="submenu">
+						<div class="wrap">
+							<p>사이트 이용</p>
+<ul>
+	<li><a href="/songlim/guide/sitemap.jsp">사이트맵</a></li>
+	<li><a href="/songlim/guide/joinus.jsp">회원관리</a>
+		<ul>
+			<li><a href="https://lib.icdonggu.go.kr/libsearch/join/intro.do">회원가입</a></li>
+			<li><a href="https://lib.icdonggu.go.kr/libsearch/join/findIdView.do">아이디 찾기</a></li>
+			<li><a href="https://lib.icdonggu.go.kr/libsearch/join/findPwView.do">비밀번호 찾기</a></li>
+			<li><a href="/songlim/guide/agreement.jsp">이용약관</a></li>
+		</ul>
+	</li>
+	<li><a href="/songlim/guide/policy.jsp">개인정보처리방침</a>
+		<ul>
+			<li><a href="/songlim/guide/policy.jsp">개인정보처리방침</a></li>
+			<li><a href="/songlim/guide/policy_offer.jsp">개인정보 이용‧제공</a></li>
+			<li><a href="/songlim/guide/policy_refer.jsp">개인정보처리 위탁</a></li>
+		</ul>
+	</li>
+	<li><a href="/songlim/guide/email.jsp">이메일무단수집거부</a></li>
+</ul></div>
+					</div>
+				</li>
+			</ul>
+		</nav>
+		<ul id="gnb">
+	<li class="gnb_dglibrary"><a href="#">동구도서관</a>
+		<ul>
+	<li><a href="/main/">통합홈페이지</a></li> 
+	<li><a href="/songlim/">송림도서관</a></li>
+	<li><a href="/erum/">이룸청소년도서관</a></li>
+	<li><a href="/shsmall/">송현작은도서관</a></li>
+	<li><a href="/dream/">꿈드림어린이영어도서관</a></li>
+</ul></li>
+	<!-- 로그인/로그아웃 -->
+	<li class="gnb_login"><a href="/main/login.jsp" onclick="goLoginForm(this);">로그인</a></li>
+	<li class="gnb_menu dp_pc stiemapUrl"><a href="/songlim/guide/sitemap.jsp">사이트맵</a></li>
+	<li class="gnb_menu dp_mb"><a href="#">사이트맵</a></li>
+</ul>
+
+<script>
+	$(window).ready(function() {
+		/* var bodyID = $('body').attr('id').replace('Library','');
+		var biv = $('a[href*="bodyIDvalue"');
+		biv.attr('href', biv.attr('href').replace('bodyIDvalue',bodyID)); */
+		var loginhref =$(' .gnb_login a').attr('href');
+		if (loginhref) {
+		  loginhref = loginhref.replace('/main/', '');
+		}		
+		$('#songlimLibrary .gnb_login a').attr('href', '/songlim/'+loginhref);
+		$('#irumLibrary .gnb_login a').attr('href', '/erum/'+loginhref);
+		$('#shsmallLibrary .gnb_login a').attr('href', '/shsmall/'+loginhref);
+		$('#childengLibrary .gnb_login a').attr('href', '/dream/'+loginhref);
+		$('#songlimLibrary #gnb .stiemapUrl a').attr('href','/songlim/guide/sitemap.jsp');
+		$('#irumLibrary #gnb .stiemapUrl a').attr('href','/erum/guide/sitemap.jsp');
+		$('#shsmallLibrary #gnb .stiemapUrl a').attr('href','/shsmall/guide/sitemap.jsp');
+		$('#childengLibrary #gnb .stiemapUrl a').attr('href','/dream/guide/sitemap.jsp'); 
+	});	
+</script></div>
+</header><!-- header end -->
+		<!-- contents str -->
+		<div id="contents" class="wrap">
+			<div class="intro">
+				<div class="visual">
+					<!-- 검색 --><div class="m_search">
+	<form name="frm" action="https://lib.icdonggu.go.kr/libsearch/book/bookSearchList.do" method="post" target="_blank" title="새창" onsubmit="return fn_fn_bookTitleCheck();">
+		<input type="hidden" name="MANAGE_CODE" value="MA" />
+		<input type="text" name="keyword" id="keyword" title="검색어" placeholder="송림도서관 자료검색">
+		<input type="submit" value="검색">
+	</form>
+</div>
+
+<script>
+	$(window).ready(function() {
+		var h1 = $('h1>a').html();
+		$('.m_search input[type=text]').attr('placeholder', h1+' 자료검색');
+	});	
+</script>
+
+<script>
+	function fn_fn_bookTitleCheck(){
+		var keyword = $("#keyword").val();
+		if(keyword == '' || keyword == null){
+	    	alert("도서명을 입력해주세요.");	    	
+	    	return false;
+		}
+	}
+
+</script></div>
+				<!-- 로그인 --><div class="m_login loginBox">
+				<p class="tit"></p>
+				<form name="frm" action="/login/login.do" method="post" onsubmit="return fn_loginPro()">
+					<input type="hidden" name="main_url" value="songlim" />
+					<input type="hidden" name="loginSecureKey" value="jAGaOchql/5IdeSAjmjDyBhDMOPIubTHFHjfkcP2RUM=" >
+					<input type="text" name="login_id" id="login_id" placeholder="아이디">
+					<input type="password" name="login_pwd" id="login_pwd" placeholder="비밀번호">
+					<input type="submit" value="로그인">
+				</form>
+				<ul class="m_findid">
+					<li><a href="https://lib.icdonggu.go.kr/libsearch/join/findIdView.do">아이디 찾기</a></li>
+					<li><a href="https://lib.icdonggu.go.kr/libsearch/join/findPwView.do">비밀번호 찾기</a></li>
+				</ul>
+				<p class="m_join"><a href="https://lib.icdonggu.go.kr/libsearch/join/intro.do">회원가입</a></p>
+			</div>
+		<script>
+	$(window).ready(function() {
+		var h1 = $('h1>a').html();
+		$('.m_login p.tit').html(h1);
+	});	
+	function fn_loginPro() {
+		if($("#login_id").val() == ""){
+			alert("아이디를 입력해주세요.");
+			$("#login_id").focus();
+			return false;
+		}
+		
+		if($("#login_pwd").val() == ""){
+			alert("비밀번호를 입력해주세요.");
+			$("#login_pwd").focus();
+			return false;
+		}	
+	   
+	}
+</script><ul class="banr">
+					<li class="ic01"><a href="/songlim/login.jsp?return_uri=/songlim/" onclick="return confirm('로그인이 필요한 서비스 입니다.');"><span>전자도서관</span></a></li>
+					<li class="ic02"><a href="/songlim/service/reading.jsp" target="_blank" title="새창"><span>열람좌석</span></a></li>
+					<li class="ic03"><a href="/songlim/apply/edu.jsp"><span>강좌참여신청</span></a></li>
+					<li class="ic04"><a href="/songlim/community/photo_songlim.jsp"><span>송림갤러리</span></a></li>
+					<li class="ic06"><a href="/songlim/introduce/join.jsp"><span>회원가입 안내</span></a></li>
+					<!-- <li class="ic05"><a href="/songlim/introduce/small.jsp"><span>작은도서관</span></a></li> -->
+				</ul>
+				<div class="closed">
+	<p class="tit"><span>5월 휴관일</span></p>
+	<ul class="day">
+		<li>4</li>
+							<li>5</li>
+							<li>11</li>
+							<li>18</li>
+							<li>24</li>
+							<li>25</li>
+							</ul>
+	<ul class="list dp_songlim">
+		<li>정기휴관일 : 매주 월요일</li>
+		<li>법정공휴일(국경일과 겹치는 토&middot;일요일)</li>
+		<li>기타 도서관장이 정하는 임시휴관일</li>
+	</ul>
+	<ul class="list dp_irum">
+		<li>정기휴관일 : 매주 월요일</li>
+		<li>법정공휴일(국경일과 겹치는 토&middot;일요일)</li>
+		<li>기타 도서관장이 정하는 임시휴관일</li>
+	</ul>
+	<ul class="list dp_shsmall">
+		<li>정기휴관일 : 매주 월&middot;일요일</li>
+		<li>법정공휴일(국경일과 겹치는 토요일)</li>
+		<li>기타 도서관장이 정하는 임시휴관일</li>
+	</ul>
+	<ul class="list dp_dream">
+		<li>정기휴관일 : 매주 금요일</li>
+		<li>법정공휴일(국경일과 겹치는 토&middot;일요일)</li>
+		<li>기타 도서관장이 정하는 임시휴관일</li>
+	</ul>
+	<p class="btn_gomore dp_pc"><a href="introduce/operate.jsp">이용시간 보기</a></p>
+	<p class="btn_libmore dp_mb"><a href="introduce/operate.jsp" class="more"><span></span>이용시간 보기</a></p>
+</div>
+
+<script>
+	$(window).ready(function() {
+		$('#songlimLibrary :where(.btn_gomore a, btn_libmore a)').attr('href', 'introduce/operate_songlim.jsp');
+		$('#irumLibrary :where(.btn_gomore a, btn_libmore a)').attr('href', 'introduce/operate_erum.jsp');
+		$('#shsmallLibrary :where(.btn_gomore a, btn_libmore a)').attr('href', 'introduce/operate_shsmall.jsp');
+		$('#childengLibrary :where(.btn_gomore a, btn_libmore a)').attr('href', 'introduce/operate_dream.jsp');
+	});	
+</script></div>
+			<div class="board">
+				<!-- 공지사항 --><div class="notice">
+	<h3>공지사항</h3>
+	<ul>
+		<li>
+						<a href="/songlim/bbs/bbsMsgDetail.do?msg_seq=194&bcd=songlim_notice">
+							<p class="tit">상호대차 대출 중단안내(5/5 어린이날)</p>
+							<p class="date">2026.04.28</p>
+						</a>
+					</li>
+				<li>
+						<a href="/songlim/bbs/bbsMsgDetail.do?msg_seq=193&bcd=songlim_notice">
+							<p class="tit">사물함 이용 안내(5~6월)</p>
+							<p class="date">2026.04.27</p>
+						</a>
+					</li>
+				<li>
+						<a href="/songlim/bbs/bbsMsgDetail.do?msg_seq=158&bcd=songlim_notice">
+							<p class="tit">송림도서관 리브로피아 앱 서비스 운영 안내</p>
+							<p class="date">2025.07.24</p>
+						</a>
+					</li>
+				<li>
+						<a href="/songlim/bbs/bbsMsgDetail.do?msg_seq=156&bcd=songlim_notice">
+							<p class="tit">송림도서관 상호대차 서비스 운영 안내</p>
+							<p class="date">2025.07.08</p>
+						</a>
+					</li>
+				<li>
+						<a href="/songlim/bbs/bbsMsgDetail.do?msg_seq=145&bcd=songlim_notice">
+							<p class="tit">송림도서관 도서예약서비스&amp;가족회원 운영 안내</p>
+							<p class="date">2025.03.04</p>
+						</a>
+					</li>
+				</ul>
+	<p class="btn_libmore"><a href="community/notice_songlim.jsp" class="more"><span></span>공지사항 더보기</a></p>
+</div><!-- 교육문화행사 --><div class="culture">
+	<h3>교육문화행사</h3>
+	<ul>
+		<li>
+						<a href="/songlim/bbs/bbsMsgDetail.do?msg_seq=76&bcd=songlim_info">
+							<p class="tit">2026년 송림도서관 북스타트 주간 행사 안내</p>
+							<p class="view">자세히보기</p>
+						</a>
+					</li>
+				<li>
+						<a href="/songlim/bbs/bbsMsgDetail.do?msg_seq=75&bcd=songlim_info">
+							<p class="tit">안효림 작가와의 만남 &lt;자개장 할머니랑 보석 따러 가자!&gt; 안내</p>
+							<p class="view">자세히보기</p>
+						</a>
+					</li>
+				<li>
+						<a href="/songlim/bbs/bbsMsgDetail.do?msg_seq=74&bcd=songlim_info">
+							<p class="tit">2026년 송림도서관 상반기 북스타트 책놀이 안내</p>
+							<p class="view">자세히보기</p>
+						</a>
+					</li>
+				<li>
+						<a href="/songlim/bbs/bbsMsgDetail.do?msg_seq=69&bcd=songlim_info">
+							<p class="tit">2026년 송림도서관 상반기 강좌 수강생 모집 안내</p>
+							<p class="view">자세히보기</p>
+						</a>
+					</li>
+				</ul>
+	<p class="btn_libmore"><a href="apply/info.jsp" class="more"><span></span>교육문화행사 더보기</a></p>
+</div></div>
+			<div class="pgmzone">
+				<!-- 프로그램 --><div class="program">
+	<div class="libtab">
+		<h3>프로그램</h3>
+		<!---->
+	</div>
+
+	<!-- 교육 프로그램 -->
+	<div class="libtabcon" id="program00">
+		<h4 class="ir">전체 프로그램</h4>
+		<ul class="list">
+					<li class="songlim">
+							<div class="name">
+								<span class="tag_place">행사</span>
+								<p><a href="/program/programInfoDetail.do?prgm_seq=618&amp;prgmdiv=songlim">(오전) 5월 문화가 있는 날_도시락플라워케이크</a></p>
+							</div>
+							<ul>
+								<li>
+									<p class="q">접수</p>
+									<p class="a">2026.05.12 ~ 2026.05.19</p>
+										</li>
+								<li>
+									<p class="q">대상</p>
+									<p class="a">전체</p>
+								</li>
+								<li>
+									<p class="q">교육</p>
+									<p class="a">2026.05.27 ~ 2026.05.27</p>
+								</li>
+								<li>
+									<p class="q">수강료</p>
+									<p class="a">무료(재료비별도)</p>
+										</li>
+							</ul>
+						</li>
+					<li class="songlim">
+							<div class="name">
+								<span class="tag_place">교육</span>
+								<p><a href="/program/programInfoDetail.do?prgm_seq=615&amp;prgmdiv=songlim">[안효림 작가와의 만남] 자개장 할머니랑 보석 따러 가자!</a></p>
+							</div>
+							<ul>
+								<li>
+									<p class="q">접수</p>
+									<p class="a">2026.05.08 ~ 2026.05.23</p>
+										</li>
+								<li>
+									<p class="q">대상</p>
+									<p class="a">전체</p>
+								</li>
+								<li>
+									<p class="q">교육</p>
+									<p class="a">2026.05.23 ~ 2026.05.23</p>
+								</li>
+								<li>
+									<p class="q">수강료</p>
+									<p class="a">무료(재료비별도)</p>
+										</li>
+							</ul>
+						</li>
+					<li class="songlim">
+							<div class="name">
+								<span class="tag_place">교육</span>
+								<p><a href="/program/programInfoDetail.do?prgm_seq=609&amp;prgmdiv=songlim">[상반기 북스타트 책놀이] 그림책 읽고 만들고 신나게 놀자!</a></p>
+							</div>
+							<ul>
+								<li>
+									<p class="q">접수</p>
+									<p class="a">2026.04.24 ~ 2026.05.13</p>
+										</li>
+								<li>
+									<p class="q">대상</p>
+									<p class="a">유아(5~7세)</p>
+								</li>
+								<li>
+									<p class="q">교육</p>
+									<p class="a">2026.05.07 ~ 2026.05.28</p>
+								</li>
+								<li>
+									<p class="q">수강료</p>
+									<p class="a">무료(재료비별도)</p>
+										</li>
+							</ul>
+						</li>
+					<li class="songlim">
+							<div class="name">
+								<span class="tag_place">행사</span>
+								<p><a href="/program/programInfoDetail.do?prgm_seq=595&amp;prgmdiv=songlim">4월 문화가 있는 날_라탄공예 해바라기거울</a></p>
+							</div>
+							<ul>
+								<li>
+									<p class="q">접수</p>
+									<p class="a">2026.04.14 ~ 2026.04.21</p>
+										</li>
+								<li>
+									<p class="q">대상</p>
+									<p class="a">전체</p>
+								</li>
+								<li>
+									<p class="q">교육</p>
+									<p class="a">2026.04.29 ~ 2026.04.29</p>
+								</li>
+								<li>
+									<p class="q">수강료</p>
+									<p class="a">무료(재료비별도)</p>
+										</li>
+							</ul>
+						</li>
+					<li class="songlim">
+							<div class="name">
+								<span class="tag_place">행사</span>
+								<p><a href="/program/programInfoDetail.do?prgm_seq=591&amp;prgmdiv=songlim">[도서관주간 행사] 그림책, 꽃밭에서</a></p>
+							</div>
+							<ul>
+								<li>
+									<p class="q">접수</p>
+									<p class="a">2026.04.02 ~ 2026.04.17</p>
+										</li>
+								<li>
+									<p class="q">대상</p>
+									<p class="a">어린이</p>
+								</li>
+								<li>
+									<p class="q">교육</p>
+									<p class="a">2026.04.18 ~ 2026.04.18</p>
+								</li>
+								<li>
+									<p class="q">수강료</p>
+									<p class="a">무료(재료비별도)</p>
+										</li>
+							</ul>
+						</li>
+					<li class="songlim">
+							<div class="name">
+								<span class="tag_place">행사</span>
+								<p><a href="/program/programInfoDetail.do?prgm_seq=590&amp;prgmdiv=songlim">[도서관주간 행사] 북 핸드크림 &amp; 비즈 끈갈피 만들기</a></p>
+							</div>
+							<ul>
+								<li>
+									<p class="q">접수</p>
+									<p class="a">2026.04.02 ~ 2026.04.15</p>
+										</li>
+								<li>
+									<p class="q">대상</p>
+									<p class="a">성인</p>
+								</li>
+								<li>
+									<p class="q">교육</p>
+									<p class="a">2026.04.16 ~ 2026.04.16</p>
+								</li>
+								<li>
+									<p class="q">수강료</p>
+									<p class="a">무료(재료비별도)</p>
+										</li>
+							</ul>
+						</li>
+					</ul>
+			</div>
+
+	<!-- 교육 프로그램 -->
+	<div class="libtabcon" id="program01">
+		<h4 class="ir">교육 프로그램</h4>
+		<ul class="list">
+					<li class="songlim">
+							<div class="name">
+								<span class="tag_place">교육</span>
+								<p><a href="/program/programInfoDetail.do?prgm_seq=615&amp;prgmdiv=songlim">[안효림 작가와의 만남] 자개장 할머니랑 보석 따러 가자!</a></p>
+							</div>
+							<ul>
+								<li>
+									<p class="q">접수</p>
+									<p class="a">2026.05.08 ~ 2026.05.23</p>
+										</li>
+								<li>
+									<p class="q">대상</p>
+									<p class="a">전체</p>
+								</li>
+								<li>
+									<p class="q">교육</p>
+									<p class="a">2026.05.23 ~ 2026.05.23</p>
+								</li>
+								<li>
+									<p class="q">수강료</p>
+									<p class="a">무료(재료비별도)</p>
+										</li>
+							</ul>
+						</li>
+					<li class="songlim">
+							<div class="name">
+								<span class="tag_place">교육</span>
+								<p><a href="/program/programInfoDetail.do?prgm_seq=609&amp;prgmdiv=songlim">[상반기 북스타트 책놀이] 그림책 읽고 만들고 신나게 놀자!</a></p>
+							</div>
+							<ul>
+								<li>
+									<p class="q">접수</p>
+									<p class="a">2026.04.24 ~ 2026.05.13</p>
+										</li>
+								<li>
+									<p class="q">대상</p>
+									<p class="a">유아(5~7세)</p>
+								</li>
+								<li>
+									<p class="q">교육</p>
+									<p class="a">2026.05.07 ~ 2026.05.28</p>
+								</li>
+								<li>
+									<p class="q">수강료</p>
+									<p class="a">무료(재료비별도)</p>
+										</li>
+							</ul>
+						</li>
+					<li class="songlim">
+							<div class="name">
+								<span class="tag_place">교육</span>
+								<p><a href="/program/programInfoDetail.do?prgm_seq=581&amp;prgmdiv=songlim">[송림]상반기강좌_다독다독 그림책 놀이터(6~7세)</a></p>
+							</div>
+							<ul>
+								<li>
+									<p class="q">접수</p>
+									<p class="a">2026.03.05 ~ 2026.03.19</p>
+										</li>
+								<li>
+									<p class="q">대상</p>
+									<p class="a">어린이</p>
+								</li>
+								<li>
+									<p class="q">교육</p>
+									<p class="a">2026.03.27 ~ 2026.05.29</p>
+								</li>
+								<li>
+									<p class="q">수강료</p>
+									<p class="a">무료(재료비별도)</p>
+										</li>
+							</ul>
+						</li>
+					<li class="songlim">
+							<div class="name">
+								<span class="tag_place">교육</span>
+								<p><a href="/program/programInfoDetail.do?prgm_seq=580&amp;prgmdiv=songlim">[송림]상반기강좌_그림책 문해력 놀이(초등1~2)(추가모집)</a></p>
+							</div>
+							<ul>
+								<li>
+									<p class="q">접수</p>
+									<p class="a">2026.03.05 ~ 2026.05.21</p>
+										</li>
+								<li>
+									<p class="q">대상</p>
+									<p class="a">어린이</p>
+								</li>
+								<li>
+									<p class="q">교육</p>
+									<p class="a">2026.03.26 ~ 2026.05.28</p>
+								</li>
+								<li>
+									<p class="q">수강료</p>
+									<p class="a">무료(재료비별도)</p>
+										</li>
+							</ul>
+						</li>
+					<li class="songlim">
+							<div class="name">
+								<span class="tag_place">교육</span>
+								<p><a href="/program/programInfoDetail.do?prgm_seq=579&amp;prgmdiv=songlim">[송림]상반기강좌_보드판 위의 수학원정대(초등3~4) (추가모집)**1~2학년도 여기에 신청해주세요**</a></p>
+							</div>
+							<ul>
+								<li>
+									<p class="q">접수</p>
+									<p class="a">2026.03.05 ~ 2026.05.20</p>
+										</li>
+								<li>
+									<p class="q">대상</p>
+									<p class="a">어린이</p>
+								</li>
+								<li>
+									<p class="q">교육</p>
+									<p class="a">2026.03.25 ~ 2026.05.27</p>
+								</li>
+								<li>
+									<p class="q">수강료</p>
+									<p class="a">무료(재료비별도)</p>
+										</li>
+							</ul>
+						</li>
+					<li class="songlim">
+							<div class="name">
+								<span class="tag_place">교육</span>
+								<p><a href="/program/programInfoDetail.do?prgm_seq=578&amp;prgmdiv=songlim">[송림]상반기강좌_선과 색으로 그리는 일상 : 드로잉&amp;과슈 기초(성인)</a></p>
+							</div>
+							<ul>
+								<li>
+									<p class="q">접수</p>
+									<p class="a">2026.03.05 ~ 2026.03.19</p>
+										</li>
+								<li>
+									<p class="q">대상</p>
+									<p class="a">성인</p>
+								</li>
+								<li>
+									<p class="q">교육</p>
+									<p class="a">2026.03.28 ~ 2026.05.30</p>
+								</li>
+								<li>
+									<p class="q">수강료</p>
+									<p class="a">무료(재료비별도)</p>
+										</li>
+							</ul>
+						</li>
+					</ul>
+			</div>
+	<!-- 행사 프로그램 -->
+	<div class="libtabcon" id="program02">
+		<h4 class="ir">행사 프로그램</h4>
+		<ul class="list">
+					<li class="songlim">
+							<div class="name">
+								<span class="tag_place">행사</span>
+								<p><a href="/program/programInfoDetail.do?prgm_seq=618&amp;prgmdiv=songlim">(오전) 5월 문화가 있는 날_도시락플라워케이크</a></p>
+							</div>
+							<ul>
+								<li>
+									<p class="q">접수</p>
+									<p class="a">2026.05.12 ~ 2026.05.19</p>
+										</li>
+								<li>
+									<p class="q">대상</p>
+									<p class="a">전체</p>
+								</li>
+								<li>
+									<p class="q">교육</p>
+									<p class="a">2026.05.27 ~ 2026.05.27</p>
+								</li>
+								<li>
+									<p class="q">수강료</p>
+									<p class="a">무료(재료비별도)</p>
+										</li>
+							</ul>
+						</li>
+					<li class="songlim">
+							<div class="name">
+								<span class="tag_place">행사</span>
+								<p><a href="/program/programInfoDetail.do?prgm_seq=595&amp;prgmdiv=songlim">4월 문화가 있는 날_라탄공예 해바라기거울</a></p>
+							</div>
+							<ul>
+								<li>
+									<p class="q">접수</p>
+									<p class="a">2026.04.14 ~ 2026.04.21</p>
+										</li>
+								<li>
+									<p class="q">대상</p>
+									<p class="a">전체</p>
+								</li>
+								<li>
+									<p class="q">교육</p>
+									<p class="a">2026.04.29 ~ 2026.04.29</p>
+								</li>
+								<li>
+									<p class="q">수강료</p>
+									<p class="a">무료(재료비별도)</p>
+										</li>
+							</ul>
+						</li>
+					<li class="songlim">
+							<div class="name">
+								<span class="tag_place">행사</span>
+								<p><a href="/program/programInfoDetail.do?prgm_seq=591&amp;prgmdiv=songlim">[도서관주간 행사] 그림책, 꽃밭에서</a></p>
+							</div>
+							<ul>
+								<li>
+									<p class="q">접수</p>
+									<p class="a">2026.04.02 ~ 2026.04.17</p>
+										</li>
+								<li>
+									<p class="q">대상</p>
+									<p class="a">어린이</p>
+								</li>
+								<li>
+									<p class="q">교육</p>
+									<p class="a">2026.04.18 ~ 2026.04.18</p>
+								</li>
+								<li>
+									<p class="q">수강료</p>
+									<p class="a">무료(재료비별도)</p>
+										</li>
+							</ul>
+						</li>
+					<li class="songlim">
+							<div class="name">
+								<span class="tag_place">행사</span>
+								<p><a href="/program/programInfoDetail.do?prgm_seq=590&amp;prgmdiv=songlim">[도서관주간 행사] 북 핸드크림 &amp; 비즈 끈갈피 만들기</a></p>
+							</div>
+							<ul>
+								<li>
+									<p class="q">접수</p>
+									<p class="a">2026.04.02 ~ 2026.04.15</p>
+										</li>
+								<li>
+									<p class="q">대상</p>
+									<p class="a">성인</p>
+								</li>
+								<li>
+									<p class="q">교육</p>
+									<p class="a">2026.04.16 ~ 2026.04.16</p>
+								</li>
+								<li>
+									<p class="q">수강료</p>
+									<p class="a">무료(재료비별도)</p>
+										</li>
+							</ul>
+						</li>
+					<li class="songlim">
+							<div class="name">
+								<span class="tag_place">행사</span>
+								<p><a href="/program/programInfoDetail.do?prgm_seq=538&amp;prgmdiv=songlim">크리스마스 레진 가방걸이 만들기(초등 3~6학년)</a></p>
+							</div>
+							<ul>
+								<li>
+									<p class="q">접수</p>
+									<p class="a">2025.12.02 ~ 2025.12.19</p>
+										</li>
+								<li>
+									<p class="q">대상</p>
+									<p class="a">어린이</p>
+								</li>
+								<li>
+									<p class="q">교육</p>
+									<p class="a">2025.12.20 ~ 2025.12.20</p>
+								</li>
+								<li>
+									<p class="q">수강료</p>
+									<p class="a">무료(재료비별도)</p>
+										</li>
+							</ul>
+						</li>
+					<li class="songlim">
+							<div class="name">
+								<span class="tag_place">행사</span>
+								<p><a href="/program/programInfoDetail.do?prgm_seq=537&amp;prgmdiv=songlim">크리스마스 아크릴 무드등 만들기(성인)</a></p>
+							</div>
+							<ul>
+								<li>
+									<p class="q">접수</p>
+									<p class="a">2025.12.02 ~ 2025.12.17</p>
+										</li>
+								<li>
+									<p class="q">대상</p>
+									<p class="a">성인</p>
+								</li>
+								<li>
+									<p class="q">교육</p>
+									<p class="a">2025.12.18 ~ 2025.12.18</p>
+								</li>
+								<li>
+									<p class="q">수강료</p>
+									<p class="a">무료(재료비별도)</p>
+										</li>
+							</ul>
+						</li>
+					</ul>
+			</div>
+</div><!-- 팝업존 --><div class="pzone">
+	<h3 class="dp_mb">팝업존</h3>
+	<ul class="list">
+		<li>
+			  			<a href="https://lib.icdonggu.go.kr/program/programInfoDetail.do?prgm_seq=615&amp;prgmdiv=songlim" target="_blank" title="새창열림">
+						<img src="/images/popupzone/jagaejang_halmeonirang_boseok_ttalea_gaja.jpg" alt="[안효림 작가와의 만남] 자개장 할머니랑 보석 따러 가자!">
+						</a>
+						</li>
+				<li>
+			  			<a href="https://lib.icdonggu.go.kr/program/programInfoDetail.do?prgm_seq=609&amp;prgmdiv=songlim" target="_blank" title="새창열림">
+						<img src="/images/popupzone/sangbangi_bukseutateu_chaeknoli_hongbo_poseuteo.jpg" alt="2026년 송림도서관 상반기 북스타트 책놀이">
+						</a>
+						</li>
+				<li>
+			  			<img src="/images/popupzone/bukseutateujuganhaengsa_hongbo_poseuteo.jpg" alt="2026년 송림도서관 도서관주간 행사 안내">
+						</li>
+				<li>
+			  			<a href="https://lib.icdonggu.go.kr/program/programInfoDetail.do?prgm_seq=580&amp;prgmdiv=songlim" target="_blank" title="새창열림">
+						<img src="/images/popupzone/(hongbomul)geurimchaek_munhaeryeok_noli(1).jpg" alt="그림책 문해력 놀이">
+						</a>
+						</li>
+				<li>
+			  			<a href="https://lib.icdonggu.go.kr/program/programInfoDetail.do?prgm_seq=579&amp;prgmdiv=songlim" target="_blank" title="새창열림">
+						<img src="/images/popupzone/(hongbomul)bodeupan_wiui_suhakwonjeongdae(1).jpg" alt="2026년 상반기 강좌_보드판 위의 수학원정대">
+						</a>
+						</li>
+				<li>
+			  			<a href="https://lib.icdonggu.go.kr/main/bbs/bbsMsgDetail.do?msg_seq=69&amp;bcd=songlim_info" target="_blank" title="새창열림">
+						<img src="/images/popupzone/2026nyeon_sangbangi_gangjwa_hongbomul.jpg" alt="2026년 상반기 강좌 안내">
+						</a>
+						</li>
+				<li>
+			  			<a href="https://lib.icdonggu.go.kr/songlim/apply/reading.jsp" target="_blank" title="새창열림">
+						<img src="/images/popupzone/a2poseuteo_jejak_001.jpg" alt="송림도서관 2026 독서동아리 회원모집">
+						</a>
+						</li>
+				</ul>
+	<ul class="control">
+		<li class="prev dp_pc"><a href="#" class="btn_arrL">이전</a></li>
+		<li class="cnt"><span class="cntStt">1</span> / <span class="cntEnd">1</span></li>
+		<li class="next dp_pc"><a href="#" class="btn_arrR">다음</a></li>
+	</ul>
+</div>
+
+<script>
+	$(function(){
+		visualSlideUtil({
+			location: ".pzone .list li",		// 필수 입력 - 적용할 요소의 자식까지의 경로 
+			position: "left",			// 필수 입력 - 상하 좌우 구분("left" 또는 "top"으로)
+			touch:[true, 0] ,				// 선택 입력 - 터치 사용여부(true 또는 false)
+			auto: [true, 3500, 700]  ,			// 선택 입력 - 자동재생 사용여부(true 또는 false)
+			next: ".pzone .control .next" ,		// 선택 입력 - 다음 버튼 (버튼 요소의  경로 또는 id)
+			prev: ".pzone .control .prev" ,		// 선택 입력 - 이전 버튼 (버튼 요소의  경로 또는 id)
+			stop: [".pzone .control .stop", ".pzone .control .play"] ,		// 선택 입력 - 정지 버튼 (버튼 요소의  경로 또는 id) - 정지버튼과 재생버튼이 나눠져있을경우 [정지,재생]으로 입력(상세 조정 참고)
+			count: [".pzone .cntStt",".pzone .cntEnd"]	// 선택 입력 - 숫자 카운트 [바뀌는숫자,전체 숫자]를 표시할 요소의 경로 또는 id를 넣어준다
+		});
+	});
+</script></div>
+			<!-- 신간도서 --><div class="newbook">
+	<div class="libtab">
+		<h3>신착도서</h3>		
+	</div>
+	<!-- 전체 신착도서 -->
+	<div class="libtabcon" id="newbook00">
+		<h4 class="ir">전체 신착도서</h4>
+		<ul>
+			<li class="songlim">
+						<p class="img"><a href="https://lib.icdonggu.go.kr/libsearch/book/bookNewDetail.do?species_key=90757848&amp;reg_no=JU0000044660" target="_blank" title="새창"><img src="https://image.aladin.co.kr/product/39117/44/cover200/k652137351_2.jpg" alt=" 이미지"></a></p>
+						<p class="name"><a href="https://lib.icdonggu.go.kr/libsearch/book/bookNewDetail.do?species_key=90757848&amp;reg_no=JU0000044660" target="_blank" title="새창">흔한남매 과학 탐험대. 17: 뇌와 호르몬</a></p>
+						<p class="info"><span>흔한남매 원작 ; 김언정 ; 손은경 [공]글 ; 김덕영 그림</span><span>어린이자료실</span></p>
+					</li>
+				<li class="songlim">
+						<p class="img"><a href="https://lib.icdonggu.go.kr/libsearch/book/bookNewDetail.do?species_key=90757845&amp;reg_no=JU0000044659" target="_blank" title="새창"><img src="https://image.aladin.co.kr/product/39134/78/cover200/k982137650_1.jpg" alt=" 이미지"></a></p>
+						<p class="name"><a href="https://lib.icdonggu.go.kr/libsearch/book/bookNewDetail.do?species_key=90757845&amp;reg_no=JU0000044659" target="_blank" title="새창">흔한남매. 22</a></p>
+						<p class="info"><span>흔한남매 원작 ; 백난도 글 ; 유난희 그림</span><span>어린이자료실</span></p>
+					</li>
+				<li class="songlim">
+						<p class="img"><a href="https://lib.icdonggu.go.kr/libsearch/book/bookNewDetail.do?species_key=90757842&amp;reg_no=JU0000044658" target="_blank" title="새창"><img src="https://image.aladin.co.kr/product/38578/34/cover200/k902135150_1.jpg" alt=" 이미지"></a></p>
+						<p class="name"><a href="https://lib.icdonggu.go.kr/libsearch/book/bookNewDetail.do?species_key=90757842&amp;reg_no=JU0000044658" target="_blank" title="새창">Go Go 카카오프렌즈. 39: 칠레(Chile)</a></p>
+						<p class="info"><span>김미영 글 ; 김정한 그림</span><span>어린이자료실</span></p>
+					</li>
+				<li class="songlim">
+						<p class="img"><a href="https://lib.icdonggu.go.kr/libsearch/book/bookNewDetail.do?species_key=90757839&amp;reg_no=JU0000044657" target="_blank" title="새창"><img src="https://image.aladin.co.kr/product/38882/24/cover200/k102137303_1.jpg" alt=" 이미지"></a></p>
+						<p class="name"><a href="https://lib.icdonggu.go.kr/libsearch/book/bookNewDetail.do?species_key=90757839&amp;reg_no=JU0000044657" target="_blank" title="새창">(흔한남매)방방곡곡 한국사. 1: 석기에서 청동기까지, 선사 시대</a></p>
+						<p class="info"><span>흔한남매 원작 ; 역사곰돌이 글 ; 유난희 그림</span><span>어린이자료실</span></p>
+					</li>
+				<li class="songlim">
+						<p class="img"><a href="https://lib.icdonggu.go.kr/libsearch/book/bookNewDetail.do?species_key=90757836&amp;reg_no=JU0000044656" target="_blank" title="새창"><img src="https://image.aladin.co.kr/product/39066/61/cover200/k252137757_1.jpg" alt=" 이미지"></a></p>
+						<p class="name"><a href="https://lib.icdonggu.go.kr/libsearch/book/bookNewDetail.do?species_key=90757836&amp;reg_no=JU0000044656" target="_blank" title="새창">우리는 죽으면 어디로 가나요?</a></p>
+						<p class="info"><span>사미 라모스 지음 ; 제님 옮김</span><span>어린이자료실</span></p>
+					</li>
+				<li class="songlim">
+						<p class="img"><a href="https://lib.icdonggu.go.kr/libsearch/book/bookNewDetail.do?species_key=90757802&amp;reg_no=JU0000044645" target="_blank" title="새창"><img src="https://image.aladin.co.kr/product/24974/92/cover200/k512632700_2.jpg" alt=" 이미지"></a></p>
+						<p class="name"><a href="https://lib.icdonggu.go.kr/libsearch/book/bookNewDetail.do?species_key=90757802&amp;reg_no=JU0000044645" target="_blank" title="새창">도서관 고양이</a></p>
+						<p class="info"><span>최지혜 지음 ; 김소라 그림</span><span>어린이자료실</span></p>
+					</li>
+				</ul>
+		<p class="btn_libmore"><a href="https://lib.icdonggu.go.kr/libsearch/book/bookNewList.do?manage_code=MA" class="more" target="_blank" title="새창"><span></span>신착도서 더보기</a></p>
+	</div>
+</div></div>
+		<!-- contents end -->
+		<!-- 모바일회원증 --><script type="text/javascript" src="/share/js/jquery-barcode.js"></script>
+
+<div class="mbCard">
+			<p class="btn_mbcard"><a href="#" onclick="alert('로그인후 사용가능합니다.')"><span>모바일회원증</span></a></p>
+		</div>
+	<!-- footer str -->
+		<footer>
+	<div class="bottom">		
+		<ul class="btm_menu">
+			<li><a href="/songlim/introduce/charter.jsp">도서관 헌장</a></li>
+			<li><a href="/songlim/introduce/rule.jsp">도서관 이용규정</a></li>
+			<li><a href="/songlim/introduce/operate_songlim.jsp">도서관 이용안내</a></li>
+			<li><a href="/songlim/guide/policy.jsp">개인정보처리방침</a></li>
+			<li><a href="/songlim/guide/email.jsp">이메일주소 무단수집거부</a></li>
+		</ul>
+		<div class="relatedsite">
+	<div>
+		<a href="#none" class="view" id="relatedView">동구 유관기관 <span>열기</span></a>
+		<div>
+			<ul>
+				<li><a target="_blank" title="새창" href="https://www.icdonggu.go.kr">인천광역시 동구청</a></li>
+				<li><a target="_blank" title="새창" href="https://www.kla.kr">한국도서관협회</a></li>
+				<li><a target="_blank" title="새창" href="https://www.nl.go.kr">국립중앙도서관</a></li>
+				<li><a target="_blank" title="새창" href="https://www.nanet.go.kr">국회도서관</a></li>
+				<li><a target="_blank" title="새창" href="https://www.dlibrary.go.kr">국가전자도서관</a></li>
+				<li><a target="_blank" title="새창" href="https://www.riss.kr">학술연구정보서비스</a></li>
+				<li><a target="_blank" title="새창" href="https://www.kisti.re.kr">한국과학기술정보연구원</a></li>
+				<li><a target="_blank" title="새창" href="http://books.nl.go.kr">책바다</a></li>
+			</ul>
+		</div>
+		<a href="#relatedView">동구 유관기관 <span>닫기</span></a>
+	</div>
+	<div>
+		<a href="#none" class="view" id="publicView">인천 공공도서관  <span>열기</span></a>
+		<div>
+			<ul>
+				<li><a target="_blank" title="새창" href="https://www.incheonlib.go.kr">인천도서관</a></li>
+				<li><a target="_blank" title="새창" href="https://lib.ice.go.kr/hwadojin">화도진도서관</a></li>
+				<li><a target="_blank" title="새창" href="https://hnrl.michu.incheon.kr">미추홀구립도서관</a></li>
+				<li><a target="_blank" title="새창" href="https://www.imla.kr/sb">수봉도서관</a></li>
+				<li><a target="_blank" title="새창" href="https://www.imla.kr/ym">율목도서관</a></li>
+				<li><a target="_blank" title="새창" href="https://www.imla.kr/kb">꿈벗도서관</a></li>
+				<li><a target="_blank" title="새창" href="https://www.yspubliclib.go.kr">연수구립도서관</a></li>
+				<li><a target="_blank" title="새창" href="https://www.namdonglib.go.kr">남동구립도서관</a></li>
+				<li><a target="_blank" title="새창" href="https://www.bppl.or.kr">부평구립도서관</a></li>
+				<li><a target="_blank" title="새창" href="https://www.issl.go.kr">서구구립도서관</a></li>
+				<li><a target="_blank" title="새창" href="https://www.gygl.go.kr">계양구립도서관</a></li>
+			</ul>
+		</div>
+		<a href="#publicView">인천 공공도서관 <span>닫기</span></a>
+	</div>
+</div></div>
+	<div class="btm_info">
+		<p class="name">송림도서관</p>
+		<address>
+
+[22571] 인천광역시 동구 새천년로 72,  송림3&middot;5동 복합청사 송림도서관(4~7층) <span class="tel"><a href="tel:032-770-6776">032-770-6776</a></span></address>
+		<p class="copy">Copyright(c) 2023 Dong-gu, Incheon. <br class="dp_mb">All rigths reserved.</p>
+	</div>
+</footer>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-Z8B294Q9VC"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-Z8B294Q9VC');
+</script><!-- footer end -->
+	</div>
+	<script>
+	$(window).ready(function() {
+		//$('.libtab>ul>li>a span').text($('.libtab>ul>li>a span:contains(";")').text().replace(';',''));
+
+		$('.libtab>ul>li>a span:contains(";")').each(function() {
+			var text = $(this).text();
+			text = text.text().replace(';', '');
+			$(this).text(text); 
+		});
+
+		$('.libtab>ul>li>a').click(function(){
+			$(this).attr('title','선택됨').parent().addClass('select');
+			$(this).parent().siblings().removeClass('select').children('a').attr('title','');
+			$(this).parents('.libtab').siblings('.libtabcon').hide();
+			$($(this).attr('href')).show();
+			$(this).parents('.libtab').find('p[data-value]').hide();
+			// $(this).parents('.libtab').find('p[data-value='+$(this).attr('href').replace("#","")+']:not(:first-child)').show();
+			$(this).parents('.libtab').find('p[data-value='+$(this).attr('href').replace("#","")+']').show();
+			/*$(this).parent().parent('ul').stop().animate({scrollLeft : 0},0);
+			var tpos = $(this).position().left-30;
+			$(this).parent().parent('ul').stop().animate({scrollLeft : tpos},0); */
+			return false;
+		});
+		$('.libtab>ul>li:not(:last-child)>a').click(function(){
+			$(this).parent().parent('ul').stop().animate({scrollLeft : 0},0);
+			var tpos = $(this).position().left-30;
+			$(this).parent().parent('ul').stop().animate({scrollLeft : tpos},0);
+		});
+		$('.libtab>ul>li:last-child>a').click(function(){
+			$(this).parent().parent('ul').stop().animate({scrollLeft : 1000},0);
+		});   
+		$('.relatedsite>div>a').click(function(){
+			$(this).siblings('div').slideToggle();
+			$(this).toggleClass('view').siblings('a').toggleClass('view');
+			//return false;
+		});
+		$('.layerPop_close a').click(function(){
+			$('#layerPop').removeClass('view');
+		});
+		$('.layerPop_open a').click(function(){
+			$('#layerPop').addClass('view');
+		});
+
+		$(window).resize(function(){
+			windowWidth = $(window).width()
+		}).resize();
+		if(windowWidth<821){
+		}		
+		else if(windowWidth>820){
+		}
+	});	
+</script>
+<script>
+	$(window).ready(function() {
+		/* inc */
+		$('.gnb_dglibrary>a').click('focusin mouseenter', function(){ 
+			//$(this).parent().siblings().removeClass('select');
+			$(this).toggleClass('close');
+			$(this).next().stop().slideToggle();
+		});
+		$('.gnb_menu a').click(function(){ 
+			$('nav').removeClass('dp_pc');
+			$('body').addClass('mb_fix');
+		});
+		$('.closeMenu a').click(function(){ 
+			$('nav').addClass('dp_pc');
+			$('body').removeClass('mb_fix','');
+		});
+
+		/* sub */
+		var current_url = "/songlim/main.jsp";
+		var tam = $("#tab>ul>li:first-child a").attr('href')
+		$("nav ul.menu a[href='"+current_url+"']").parents("nav li").addClass('select');
+		$("#lmenu a[href='"+current_url+"']").parents("#lmenu li").addClass('on');
+		$("#lmenu a[href='"+tam+"']").parents("#lmenu li").addClass('on');
+		$("#tab a[href='"+current_url+"']").parent().addClass('on').attr('title','선택됨');
+
+		$('.btn_shareSns').click(function(){
+			$(this).toggleClass('on').next().toggleClass('openSns');
+			return false;
+		});
+		$('.closeSns').click(function(){
+			$(this).parent('div').removeClass('openSns').prev().removeClass('on');
+			return false;
+		});
+		$('#lmenu>ul>li:has(ul)>a').click(function(){
+			$(this).next().slideToggle();
+			$(this).parent().addClass('select').siblings().removeClass('select').find('ul').slideUp();
+			return false;
+		});
+
+		/* contents */
+		$('.conphotoBox ul li a').click(function(){
+			$('.conphotoBox ul li').removeClass('on');
+			$(this).parent('li').addClass('on');
+			$('#conphotoView').attr('src', $(this).children('img').attr('src'));		
+			$('#conphotoView').attr('alt', $(this).children('img').attr('alt'));	
+		});
+		$.fn.hScroll = function( options ) {
+			function scroll( obj, e ) {
+			  var evt = e.originalEvent;
+			  var direction = evt.detail ? evt.detail * (-120) : evt.wheelDelta;
+			  if( direction > 0) {
+				  direction =  $(obj).scrollLeft() - 120;
+			  }
+			  else {
+				  direction = $(obj).scrollLeft() + 120;
+			  }
+			  $(obj).scrollLeft( direction );
+			  e.preventDefault();
+			}
+			$(this).width( $(this).find('div').width() );
+			$(this).bind('DOMMouseScroll mousewheel', function( e ) {
+			 scroll( this, e );
+			});
+		}
+		$('#hScroll').hScroll();
+		$('.tableBox').scroll(function(){ 
+			$(this).addClass('on');
+		});
+		$('.policyTop').click(function(){
+			var polictT = $('.individualBox').offset().top;
+			$('html, body').stop().animate({scrollTop : polictT},500);
+		});
+
+		$(window).resize(function(){
+			windowWidth = $(window).width()
+		}).resize();
+		if(windowWidth<821){
+			$('nav ul.menu>li>ul').hide();
+			$('nav ul.menu>li.select>a').next().slideDown();
+			$('nav ul.menu>li>a').click(function(){ 
+				$(this).parent().toggleClass('select');
+				$(this).toggleClass('close').next().stop().slideToggle();
+				$(this).parent().siblings().removeClass('select').children('a').removeClass('close').next('.submenu').slideUp();
+				return false;
+			});
+			$('.gnb_menu a').click(function(){ 
+				$("nav ul.menu a[href='"+current_url+"']").parents("nav li").addClass('select');
+				$('nav ul.menu>li.select').find('.submenu').slideDown();
+			});
+			$('.closeMenu a').click(function(){ 
+				$('nav ul.menu>li').removeClass('select').children('a').removeClass('close').next('.submenu').slideUp();
+			});
+		}		
+		else if(windowWidth>820){
+			var submH = $('nav ul.menu>li.on .submenu').height();
+			$('nav ul.menu>li>a').bind('focusin mouseenter', function(){ 
+				$('nav ul.menu>li').removeClass('on');
+				$(this).parent().addClass('on');
+				$('nav').addClass('on');
+				/* var submH = $('nav ul.menu>li.on .submenu').height() + 70;
+				$('.submenu_bg').height(submH) */
+			});
+			$('header').bind('mouseleave', function(){ 
+				$('nav ul.menu>li').removeClass('on');
+				$('nav').removeClass('on');
+				//$('.submenu').hide();
+			}); 
+			$('#contents a, #skipnav a').bind('focusin', function(){
+				$('nav ul.menu>li').removeClass('on');
+				$('nav').removeClass('on');
+				//$('.submenu').hide();
+			});
+		}	
+
+	});	
+	$(window).load(function() {
+		var hash = window.location.hash.replace("#","");
+		$('.contab>li>a:not([target=_blank])').click(function(){
+			$(this).parent().addClass('on').attr('title','선택됨').siblings().removeClass('on').attr('title','');
+			$($(this).attr('href')).show().siblings().hide();
+			return false;
+		});
+		$('.contab a[href="#'+hash+'"').parent().addClass('on').attr('title','선택됨').siblings().removeClass('on').attr('title','');
+		$('.tabconBox>div').hide();
+		$($('.contab>li.on>a').attr('href')).show();
+		$('.tabconBox').find('#'+hash).show().siblings().hide();
+	});
+	function goLoginForm(obj){				
+		var return_uri = location.href;
+		if(return_uri.indexOf(obj.href)==-1){
+			return_uri = return_uri.replace("?","!");
+			return_uri = return_uri.replace(/&amp;/g,"!");
+			return_uri = return_uri.replace(/&/g,"!");
+
+			var arrDns = return_uri.split("//"); 
+			return_uri = arrDns[1].substring(arrDns[1].indexOf("/"));
+			obj.href = obj.href + "?return_uri=" + return_uri;
+		}
+	}
+	function goLoginFormMsg(url, msg){
+		alert(msg);
+		var return_uri = url;
+		if(return_uri==""){
+			return_uri = location.href;				
+			return_uri = return_uri.replace("?","!");
+			return_uri = return_uri.replace(/&amp;/g,"!");
+			return_uri = return_uri.replace(/&/g,"!");
+			var arrDns = return_uri.split("//"); 
+			return_uri = arrDns[1].substring(arrDns[1].indexOf("/"));
+		}	
+		location.href = "/login/loginForm.do?return_uri=" + return_uri;
+	}
+</script></body>
+</html>
